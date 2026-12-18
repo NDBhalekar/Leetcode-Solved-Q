@@ -27,7 +27,7 @@ public:
             r=r->right;
         }
          if (left == right)
-            return (1 << left) - 1;
+            return pow(2, left) - 1;
         return 1+countNodes(root->left)+countNodes(root->right);
     }
 };

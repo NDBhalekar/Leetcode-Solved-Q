@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/0014-longest-common-prefix) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0217-contains-duplicate](https://github.com/NDBhalekar/Leecode-Solved-Q/tree/master/0217-contains-duplicate) |
+| [0283-move-zeroes](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/0283-move-zeroes) |
 | [0622-design-circular-queue](https://github.com/NDBhalekar/Leecode-Solved-Q/tree/master/0622-design-circular-queue) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/NDBhalekar/Leecode-Solved-Q/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/2108-find-first-palindromic-string-in-the-array) |
@@ -118,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0283-move-zeroes](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/0283-move-zeroes) |
 | [0443-string-compression](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/0443-string-compression) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0680-valid-palindrome-ii](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/0680-valid-palindrome-ii) |

@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0415-add-strings](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/0415-add-strings) |
+| [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/NDBhalekar/Leecode-Solved-Q/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2769-find-the-maximum-achievable-number](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/2769-find-the-maximum-achievable-number) |

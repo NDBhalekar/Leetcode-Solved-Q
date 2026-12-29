@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/NDBhalekar/Leecode-Solved-Q/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/0283-move-zeroes) |
 | [0622-design-circular-queue](https://github.com/NDBhalekar/Leecode-Solved-Q/tree/master/0622-design-circular-queue) |
+| [1672-richest-customer-wealth](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/1672-richest-customer-wealth) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/NDBhalekar/Leecode-Solved-Q/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2239-find-closest-number-to-zero](https://github.com/NDBhalekar/Leecode-Solved-Q/tree/master/2239-find-closest-number-to-zero) |
@@ -190,4 +191,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0543-diameter-of-binary-tree](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/0543-diameter-of-binary-tree) |
+## Matrix
+|  |
+| ------- |
+| [1672-richest-customer-wealth](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/1672-richest-customer-wealth) |
 <!---LeetCode Topics End-->

@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/0014-longest-common-prefix) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0217-contains-duplicate](https://github.com/NDBhalekar/Leecode-Solved-Q/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/0229-majority-element-ii) |
 | [0283-move-zeroes](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/0283-move-zeroes) |
 | [0622-design-circular-queue](https://github.com/NDBhalekar/Leecode-Solved-Q/tree/master/0622-design-circular-queue) |
 | [1672-richest-customer-wealth](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/1672-richest-customer-wealth) |
@@ -77,11 +78,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/NDBhalekar/Leecode-Solved-Q/tree/master/0001-two-sum) |
 | [0205-isomorphic-strings](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/NDBhalekar/Leecode-Solved-Q/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/0229-majority-element-ii) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/NDBhalekar/Leecode-Solved-Q/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Counting
 |  |
 | ------- |
+| [0229-majority-element-ii](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/0229-majority-element-ii) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/NDBhalekar/Leecode-Solved-Q/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Dynamic Programming
 |  |
@@ -92,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/NDBhalekar/Leecode-Solved-Q/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/0229-majority-element-ii) |
 | [2974-minimum-number-game](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/2974-minimum-number-game) |
 ## Tree
 |  |
@@ -198,4 +202,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1672-richest-customer-wealth](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/1672-richest-customer-wealth) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->

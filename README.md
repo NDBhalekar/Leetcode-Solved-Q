@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/NDBhalekar/Leecode-Solved-Q/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/0004-median-of-two-sorted-arrays) |
 | [0014-longest-common-prefix](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/0014-longest-common-prefix) |
+| [0053-maximum-subarray](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/0053-maximum-subarray) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0217-contains-duplicate](https://github.com/NDBhalekar/Leecode-Solved-Q/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/0229-majority-element-ii) |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/NDBhalekar/Leecode-Solved-Q/tree/master/0032-longest-valid-parentheses) |
+| [0053-maximum-subarray](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/0053-maximum-subarray) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/0124-binary-tree-maximum-path-sum) |
 ## Sorting
 |  |
@@ -185,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/0004-median-of-two-sorted-arrays) |
+| [0053-maximum-subarray](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/0053-maximum-subarray) |
 ## Bit Manipulation
 |  |
 | ------- |

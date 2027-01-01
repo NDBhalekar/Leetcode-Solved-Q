@@ -183,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/0004-median-of-two-sorted-arrays) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0222-count-complete-tree-nodes](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/0222-count-complete-tree-nodes) |
+| [0278-first-bad-version](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/0278-first-bad-version) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -209,4 +210,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/0229-majority-element-ii) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->

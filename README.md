@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0202-happy-number](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/0202-happy-number) |
 | [0415-add-strings](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/0415-add-strings) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/NDBhalekar/Leecode-Solved-Q/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/NDBhalekar/Leecode-Solved-Q/tree/master/0001-two-sum) |
+| [0202-happy-number](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/NDBhalekar/Leecode-Solved-Q/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/0229-majority-element-ii) |
@@ -143,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0202-happy-number](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/0283-move-zeroes) |
 | [0443-string-compression](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/0443-string-compression) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/0557-reverse-words-in-a-string-iii) |
@@ -214,4 +217,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/0278-first-bad-version) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/NDBhalekar/Leetcode-Solved-Q/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
